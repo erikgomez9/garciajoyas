@@ -1,0 +1,20 @@
+{
+  "name": "garciajoyas-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp Business para García Joyas",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["whatsapp", "bot", "webhook"],
+  "author": "Erik Gomez",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
