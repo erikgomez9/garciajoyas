@@ -16,6 +16,14 @@ const userToken = process.env.USER_TOKEN;
 const phoneNumberId = process.env.PHONE_NUMBER_ID || ''; // ID del número de teléfono de WhatsApp Business
 const wabaId = process.env.WABA_ID || ''; // WhatsApp Business Account ID
 
+// Debug logs para verificar variables de entorno
+console.log('🔧 Environment Variables Status:');
+console.log(`  - PORT: ${port}`);
+console.log(`  - VERIFY_TOKEN: ${verifyToken ? '✅ Set' : '❌ Missing'}`);
+console.log(`  - USER_TOKEN: ${userToken ? '✅ Set' : '❌ Missing'}`);
+console.log(`  - PHONE_NUMBER_ID: ${phoneNumberId ? '✅ Set' : '❌ Missing'}`);
+console.log(`  - WABA_ID: ${wabaId ? '✅ Set' : '❌ Missing'}`);
+
 if (!verifyToken) {
   console.warn('WARNING: VERIFY_TOKEN environment variable is not set');
 }
