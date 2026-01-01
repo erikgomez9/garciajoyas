@@ -64,10 +64,38 @@ async function sendWhatsAppMessage(to, message) {
 app.get('/', (req, res) => {
   const { 'hub.mode': mode, 'hub.challenge': challenge, 'hub.verify_token': token } = req.query;
 
+  // Webhook verification
   if (mode === 'subscribe' && token === verifyToken) {
     console.log('WEBHOOK VERIFIED');
     res.status(200).send(challenge);
-  } else {
+  } 
+  // Normal browser visit
+  else if (!mode && !challenge && !token) {
+    res.status(200).send(`
+      <!DOCTYPE html>
+      <html>
+      <head>
+        <title>García Joyas - WhatsApp Bot</title>
+        <style>
+          body { font-family: Arial; text-align: center; padding: 50px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+          h1 { font-size: 3em; margin: 0; }
+          p { font-size: 1.2em; }
+          .status { background: rgba(255,255,255,0.2); padding: 20px; border-radius: 10px; display: inline-block; margin-top: 30px; }
+        </style>
+      </head>
+      <body>
+        <h1>💎 García Joyas</h1>
+        <p>WhatsApp Bot API</p>
+        <div class="status">
+          <p>✅ Webhook activo y funcionando</p>
+          <p>🤖 Bot de respuestas automáticas operativo</p>
+        </div>
+      </body>
+      </html>
+    `);
+  }
+  // Invalid webhook verification
+  else {
     res.status(403).end();
   }
 });
