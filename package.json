@@ -1,0 +1,35 @@
+{
+  "name": "whatsapp-joyeria-chatbot",
+  "version": "1.0.0",
+  "description": "Chatbot de WhatsApp para sistema de joyerías",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:optimized": "node --expose-gc --max-old-space-size=512 src/index.js",
+    "dev": "node --watch src/index.js",
+    "setup-db": "node src/database/setup.js",
+    "explore-db": "node scripts/explorar-mongodb.js",
+    "verificar-productos": "node scripts/verificar_productos.js",
+    "monitorear-memoria": "node scripts/monitorear_memoria.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "chatbot",
+    "joyeria"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "multer": "^1.4.5-lts.1",
+    "natural": "^6.10.3",
+    "qrcode-terminal": "^0.12.0",
+    "twilio": "^5.11.1",
+    "whatsapp-web.js": "^1.23.0"
+  }
+}
