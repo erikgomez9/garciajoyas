@@ -1,7 +1,7 @@
 {
   "name": "whatsapp-joyeria-chatbot",
   "version": "1.0.0",
-  "description": "Chatbot de WhatsApp para sistema de joyerías",
+  "description": "Chatbot de WhatsApp para sistema de joyerías - García Joyas",
   "main": "src/index.js",
   "type": "module",
   "scripts": {
@@ -16,10 +16,14 @@
   "keywords": [
     "whatsapp",
     "chatbot",
-    "joyeria"
+    "joyeria",
+    "garcia-joyas"
   ],
-  "author": "",
-  "license": "ISC",
+  "author": "Erik Gomez",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "dependencies": {
     "axios": "^1.6.2",
     "cors": "^2.8.5",
