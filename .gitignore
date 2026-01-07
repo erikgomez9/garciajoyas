@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Dependencies
 node_modules/
 
@@ -30,24 +29,3 @@ build/
 # Temporary files
 tmp/
 temp/
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-=======
-node_modules/
-.env
-*.log
->>>>>>> b2e28ac679a623aebc0d8b2d5e99a23a3bd70e18
